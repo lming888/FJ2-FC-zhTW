@@ -1,0 +1,6 @@
+*.nes
+*.fds
+*.sav
+*.srm
+release/
+.DS_Store
