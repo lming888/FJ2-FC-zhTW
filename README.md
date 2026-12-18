@@ -7,6 +7,16 @@
 > [!NOTE]
 > 這是候選版：主要流程已實際跑過，但還沒有從頭到尾通關驗證。已知問題列在下面。
 
+## 遊戲畫面
+
+| 選擇主角 | 悟空放招 | 神龍許願 |
+|:---:|:---:|:---:|
+| ![選擇主角](docs/images/hero-select.png) | ![悟空放招](docs/images/kamehameha.png) | ![神龍許願](docs/images/wish.png) |
+
+| 劇情對話 | 商店 | 金手指選單 |
+|:---:|:---:|:---:|
+| ![劇情對話](docs/images/dialogue.png) | ![商店](docs/images/shop.png) | ![金手指選單](docs/images/cheats.png) |
+
 ## 下載與套用
 
 1. 到 [Releases 頁](../../releases) 下載 `fj2-zhtw-rc1.bps`。
